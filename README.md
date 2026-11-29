@@ -11,9 +11,9 @@
 [![GitHub Releases](https://img.shields.io/badge/Downloads-Windows%20Setup-8257e6?style=flat-square&logo=github)](https://github.com/TheMasiva/MasivaSkin/releases)
 [![Auto Updates](https://img.shields.io/badge/Updates-Signed%20Auto%20Updates-39b87f?style=flat-square)](https://github.com/TheMasiva/MasivaSkin/releases)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/V8ZGrrVwym)
-[![YouTube Teaser](https://img.shields.io/badge/YouTube-Watch%20Teaser-FF0033?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=d6i8fmS4o8g)
+[![New Showcase](https://img.shields.io/badge/YouTube-v1.0.3%20Showcase-FF0033?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=v1UOAsxGieI)
 
-**[📦 Windows Setup & Releases](https://github.com/TheMasiva/MasivaSkin/releases) · [🎬 Official Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g) · [💬 Discord Community](https://discord.gg/V8ZGrrVwym) · [🛠 Troubleshooting](#troubleshooting) · [🇹🇷 Türkçe](#turkce)**
+**[📦 Windows Setup & Releases](https://github.com/TheMasiva/MasivaSkin/releases) · [🎥 New v1.0.3 Video](https://www.youtube.com/watch?v=v1UOAsxGieI) · [💬 Discord Community](https://discord.gg/V8ZGrrVwym) · [🛠 Troubleshooting](#troubleshooting) · [🇹🇷 Türkçe](#turkce)**
 
 *An independent, unofficial project. Not affiliated with or endorsed by Valve Corporation.*
 
@@ -21,13 +21,17 @@
 
 <div align="center">
 
-### 🎬 Official Teaser · Resmî Tanıtım
+### 🎥 Masiva Skin v1.0.3 — The Kurumi Era
 
-[![Masiva Skin — Official Teaser](https://img.youtube.com/vi/d6i8fmS4o8g/hqdefault.jpg)](https://www.youtube.com/watch?v=d6i8fmS4o8g)
+**New Launcher · Updated Menu · Windows Setup · Signed Auto Updates**
 
-**[▶ Watch the Official Teaser / Yeni tanıtımı izle](https://www.youtube.com/watch?v=d6i8fmS4o8g)**
+[![Masiva Skin v1.0.3 — The Kurumi Era: launcher and customization menu](assets/masiva-skin-v1.0.3-showcase.png)](https://www.youtube.com/watch?v=v1UOAsxGieI)
 
-**[🎥 Previous Showcase / Önceki tanıtım](https://www.youtube.com/watch?v=JX4N9-Rs1TE) · [💜 Join our Discord / Discord'a katıl](https://discord.gg/V8ZGrrVwym)**
+**[▶ Watch the New v1.0.3 Showcase / Yeni 1.0.3 Tanıtımını İzle](https://www.youtube.com/watch?v=v1UOAsxGieI)**
+
+[🎬 Official Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g) · [🎥 Original Showcase](https://www.youtube.com/watch?v=JX4N9-Rs1TE) · [💜 Discord Community](https://discord.gg/V8ZGrrVwym)
+
+*Click the image above to watch the video on YouTube. / Videoyu YouTube'da izlemek için görsele tıkla.*
 
 </div>
 
@@ -97,10 +101,11 @@ Masiva Skin uses an **external Windows overlay**, **not a native game-engine men
 
 ### Watch the videos
 
-- **[🎬 Official teaser — Masiva Skin](https://www.youtube.com/watch?v=d6i8fmS4o8g)** — our latest promotional video.
+- **[🎥 Masiva Skin v1.0.3 — The Kurumi Era | New Launcher & Menu](https://www.youtube.com/watch?v=v1UOAsxGieI)** — the latest video showcase, featuring the new Windows launcher and customization interface pictured above.
+- **[🎬 Official teaser — Masiva Skin](https://www.youtube.com/watch?v=d6i8fmS4o8g)** — an earlier promotional teaser.
 - **[🎥 Original project showcase](https://www.youtube.com/watch?v=JX4N9-Rs1TE)** — an earlier look at the project; its interface may differ from newer builds.
 
-Videos demonstrate the project; the **[release notes](https://github.com/TheMasiva/MasivaSkin/releases)** remain the source for current supported features and CS2 compatibility.
+The showcase image is stored in [`assets/masiva-skin-v1.0.3-showcase.png`](assets/masiva-skin-v1.0.3-showcase.png) in this repository. GitHub displays the picture in the README; clicking it opens YouTube. **Current compatibility, downloads and fixes** are documented in the [release notes](https://github.com/TheMasiva/MasivaSkin/releases).
 
 ### Community & support
 
@@ -380,10 +385,11 @@ Masiva Skin'in menüsü oyun motorunda çizilen yerel bir menü değil, **harici
 
 ### Tanıtım videoları
 
-- **[🎬 Yeni resmî tanıtım — Masiva Skin](https://www.youtube.com/watch?v=d6i8fmS4o8g)** — projenin yeni teaser videosu.
-- **[🎥 Önceki proje tanıtımı](https://www.youtube.com/watch?v=JX4N9-Rs1TE)** — eski sürümlerden görüntüler içerebilir.
+- **[🎥 Masiva Skin v1.0.3 — The Kurumi Era | Yeni Launcher ve Menü](https://www.youtube.com/watch?v=v1UOAsxGieI)** — yukarıdaki görselde de görülen yeni launcher ve menüyü tanıttığım video.
+- **[🎬 Resmî teaser — Masiva Skin](https://www.youtube.com/watch?v=d6i8fmS4o8g)** — önceki kısa tanıtım.
+- **[🎥 İlk proje tanıtımı](https://www.youtube.com/watch?v=JX4N9-Rs1TE)** — eski sürümlerden görüntüler içerebilir.
 
-Videolar projeyi tanıtır. **Güncel özellikler ve CS2 uyumluluğu** için her zaman [Release notlarını](https://github.com/TheMasiva/MasivaSkin/releases) esas al.
+README'deki tanıtım resmi depodaki [`assets/masiva-skin-v1.0.3-showcase.png`](assets/masiva-skin-v1.0.3-showcase.png) dosyasından yüklenir; resme tıklandığında YouTube videosu açılır. **Güncel özellikler, indirmeler ve CS2 uyumluluğu** için [Release notlarını](https://github.com/TheMasiva/MasivaSkin/releases) esas al.
 
 ### Topluluk ve destek
 
@@ -597,7 +603,7 @@ Betik **x64 Release** derlemesini hazırlar ve testleri çalıştırır; kurulum
 
 **Kurumi görseli:** Kurumi temalı görsel ilgili hak sahiplerinin haklarına tabidir; bu repo, üçüncü kişilere görseli yeniden kullanma izni vermez. Herkese açık dağıtım için gerekli kullanım hakları ayrıca değerlendirilmelidir.
 
-**Proje:** [GitHub](https://github.com/TheMasiva/MasivaSkin) · **Güncellemeler:** [Releases](https://github.com/TheMasiva/MasivaSkin/releases) · **Topluluk:** [Discord](https://discord.gg/V8ZGrrVwym) · **Videolar:** [Yeni tanıtım](https://www.youtube.com/watch?v=d6i8fmS4o8g) / [Önceki tanıtım](https://www.youtube.com/watch?v=JX4N9-Rs1TE)
+**Proje:** [GitHub](https://github.com/TheMasiva/MasivaSkin) · **Güncellemeler:** [Releases](https://github.com/TheMasiva/MasivaSkin/releases) · **Topluluk:** [Discord](https://discord.gg/V8ZGrrVwym) · **Videolar:** [v1.0.3 Tanıtımı](https://www.youtube.com/watch?v=v1UOAsxGieI) / [Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g) / [İlk tanıtım](https://www.youtube.com/watch?v=JX4N9-Rs1TE)
 
 ---
 
@@ -605,7 +611,7 @@ Betik **x64 Release** derlemesini hazırlar ve testleri çalıştırır; kurulum
 
 **Made by Masiva 💜**
 
-[💬 Discord Community](https://discord.gg/V8ZGrrVwym) · [🎬 Official Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g)
+[💬 Discord Community](https://discord.gg/V8ZGrrVwym) · [🎥 Watch v1.0.3 Showcase](https://www.youtube.com/watch?v=v1UOAsxGieI) · [🎬 Official Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g)
 
 *Project information lives here. Version-specific changes live in [Releases](https://github.com/TheMasiva/MasivaSkin/releases).*
 
