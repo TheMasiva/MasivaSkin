@@ -2,36 +2,22 @@
 
 # 💜 MASIVA SKIN
 
-### Counter-Strike 2 · Client-Side Cosmetic Customization
+**Counter-Strike 2 · Client-Side Cosmetic Customization**
 
-**Windows x64 · 6 Interface Languages · Windows Setup & Signed Updates · The Kurumi Era (1.X)**
+Windows x64 · 6 Languages · The Kurumi Era (1.X)
 
-[![Windows x64](https://img.shields.io/badge/Windows-x64-303040?style=flat-square&logo=windows)](https://github.com/TheMasiva/MasivaSkin/releases)
-[![Languages](https://img.shields.io/badge/Languages-6%20Languages-6d4aff?style=flat-square)](#languages--diller)
-[![GitHub Releases](https://img.shields.io/badge/Downloads-Windows%20Setup-8257e6?style=flat-square&logo=github)](https://github.com/TheMasiva/MasivaSkin/releases)
-[![Auto Updates](https://img.shields.io/badge/Updates-Signed%20Auto%20Updates-39b87f?style=flat-square)](https://github.com/TheMasiva/MasivaSkin/releases)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/V8ZGrrVwym)
-[![New Showcase](https://img.shields.io/badge/YouTube-v1.0.3%20Showcase-FF0033?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=v1UOAsxGieI)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Setup-D93651?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/TheMasiva/MasivaSkin/releases/latest)
+[![Discord Community](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/V8ZGrrVwym)
 
-**[📦 Windows Setup & Releases](https://github.com/TheMasiva/MasivaSkin/releases) · [🎥 New v1.0.3 Video](https://www.youtube.com/watch?v=v1UOAsxGieI) · [💬 Discord Community](https://discord.gg/V8ZGrrVwym) · [🛠 Troubleshooting](#troubleshooting) · [🇹🇷 Türkçe](#turkce)**
+<a href="https://www.youtube.com/watch?v=v1UOAsxGieI">
+  <img src="assets/masiva-skin-v1.0.3-showcase.png" alt="Masiva Skin v1.0.3 — The Kurumi Era: launcher and customization menu" width="860" />
+</a>
+
+**[▶ Watch v1.0.3 Showcase](https://www.youtube.com/watch?v=v1UOAsxGieI)** · **[📦 All Releases](https://github.com/TheMasiva/MasivaSkin/releases)** · **[🇹🇷 Türkçe](#turkce)**
+
+<sub>New Launcher · Updated Menu · Windows Setup · Signed Auto Updates</sub>
 
 *An independent, unofficial project. Not affiliated with or endorsed by Valve Corporation.*
-
-</div>
-
-<div align="center">
-
-### 🎥 Masiva Skin v1.0.3 — The Kurumi Era
-
-**New Launcher · Updated Menu · Windows Setup · Signed Auto Updates**
-
-[![Masiva Skin v1.0.3 — The Kurumi Era: launcher and customization menu](assets/masiva-skin-v1.0.3-showcase.png)](https://www.youtube.com/watch?v=v1UOAsxGieI)
-
-**[▶ Watch the New v1.0.3 Showcase / Yeni 1.0.3 Tanıtımını İzle](https://www.youtube.com/watch?v=v1UOAsxGieI)**
-
-[🎬 Official Teaser](https://www.youtube.com/watch?v=d6i8fmS4o8g) · [🎥 Original Showcase](https://www.youtube.com/watch?v=JX4N9-Rs1TE) · [💜 Discord Community](https://discord.gg/V8ZGrrVwym)
-
-*Click the image above to watch the video on YouTube. / Videoyu YouTube'da izlemek için görsele tıkla.*
 
 </div>
 
